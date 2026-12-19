@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8f1e7">
+<title>Софи · Золотое Яблоко</title>
+
+<style>
+*{box-sizing:border-box}html{overscroll-behavior-y:contain}body{--bg:#f8f1e7;--fg:#231d18;--sub:#69594a;--btn:#29221e;--txt:#fff9f0;background:#e6ded3;color:var(--fg);font:16px 'Segoe UI',-apple-system,Arial,sans-serif;display:grid;place-items:center;min-height:100vh;min-height:100dvh}
+body.Plum{--bg:#331e31;--fg:#fff2e6;--sub:#e0b7ae;--btn:#f1d1bf;--txt:#331e31;background:#1f111e}
+body,figure,h1,h2,p{margin:0}main{display:flex;flex-direction:column;background:var(--bg);width:min(100%,480px,59dvh);min-height:100dvh}
+figure{position:relative;width:100%;aspect-ratio:1;container-type:inline-size;flex:none}
+video,figure:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}figure:after{content:'';background:linear-gradient(transparent 55%,#130b0999 84%,#100709e5);pointer-events:none}
+h1{position:absolute;bottom:6%;left:6.5%;font:400 18cqw/.98 Georgia,serif;letter-spacing:-.04em;color:#fff8ee;z-index:1}
+button,a{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:none;background:none;color:inherit;cursor:pointer;text-decoration:none;padding:0;font:inherit;min-height:44px}
+svg{width:24px;height:24px;fill:currentColor}button:active,a:active{opacity:.7}
+.tools{position:absolute;inset:max(5%,env(safe-area-inset-top)) 5% auto;display:flex;justify-content:space-between}
+.tools button{width:44px;height:44px;background:#120d1263;border:1px solid #fff5;border-radius:50%;color:white;backdrop-filter:blur(8px)}
+#contact svg{fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+section{width:100%;padding:0 6.5% env(safe-area-inset-bottom);container-type:inline-size;display:flex;flex:1;flex-direction:column;justify-content:space-evenly;gap:9px}
+h2{font:400 8.6cqw/1.07 Georgia,serif;letter-spacing:-.024em}
+small{display:block;color:var(--sub);font-size:3.42cqw;font-weight:600;letter-spacing:.18em;margin-top:2.9cqw}
+p{font-size:5.06cqw;line-height:1.43}
+h3{margin:0 0 3.5cqw;font:500 4.9cqw/1.2 'Segoe UI',Arial,sans-serif;text-align:center}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:3.6cqw}
+nav button{background:var(--btn);color:var(--txt);font-weight:600;font-size:5cqw;height:16cqw;border-radius:50px}
+.social{display:flex;justify-content:center;gap:9cqw}.social button{width:48px}.social svg{width:27px;height:27px}
+dialog{background:var(--bg);color:var(--fg);border:0;border-radius:18px;padding:26px 20px;width:min(90vw,366px);text-align:center}dialog::backdrop{background:#10090ab8}dialog h2{font-size:26px}dialog p{margin:16px 0;font-size:15px;white-space:pre-line}dialog button,dialog a{display:flex;width:100%;border:1px solid var(--sub);border-radius:40px;margin-top:10px}dialog [hidden]{display:none}#save,#take{background:var(--btn);color:var(--txt)}#closeBox{border:0;margin:6px 0 -12px}
+@media(min-aspect-ratio:49/100) and (orientation:portrait){section{gap:5px}h2{font-size:8cqw}small{margin-top:2cqw}p{font-size:4.85cqw;line-height:1.32}nav button{height:14.5cqw}h3{margin-bottom:2.5cqw}}
+@media(min-aspect-ratio:54/100) and (orientation:portrait){main{width:min(100%,480px,56.5dvh)}section{gap:4px}h2{font-size:7.6cqw}p{line-height:1.25}small{margin-top:1.5cqw}.social svg{width:23px;height:23px}}
+@media(orientation:landscape) and (min-width:520px),(min-width:820px) and (min-height:900px){main{flex-direction:row;align-items:center;width:min(94vw,1050px,188dvh);min-height:auto}figure,section{width:50%}section{padding:1% 3.5%;gap:3.5dvh}h2{font-size:8cqw}p{font-size:4.8cqw}nav button{height:14cqw}h3{margin-bottom:2.5cqw}}
+@media(orientation:landscape) and (max-height:350px){section{gap:6px}nav button{min-height:36px}.social button{min-height:36px}.social svg{width:21px;height:21px}}figure{touch-action:manipulation;user-select:none}figure video{pointer-events:none}
+section{justify-content:space-evenly;gap:0}
+section p{padding:4.7cqw 0;border-block:1px solid color-mix(in srgb,var(--sub) 32%,transparent);line-height:1.45;font-size:4.85cqw}
+section h2{font-size:7.85cqw;line-height:1.13}
+section small{margin-top:2cqw}
+@media(min-aspect-ratio:51/100){section p{padding:2.5cqw 0;line-height:1.28;font-size:4.5cqw}section h2{font-size:7.35cqw}}
+@media(orientation:landscape) and (min-width:520px){section{gap:min(2.4dvh,23px)}}
+#kitty{position:absolute;inset:0;z-index:3;pointer-events:none;background:#22142255;display:grid;place-items:center}
+#kitty[hidden]{display:none}#kitty svg{width:53%;height:auto;filter:drop-shadow(0 6px 12px #29172655)}
+section{text-align:center}
+.tools button{display:grid;place-items:center;box-sizing:border-box;width:44px;height:44px;padding:0;background:#18131b55;border:1px solid #ffffff66}
+.tools button svg{width:21px;height:21px;display:block;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+#contact svg{stroke-width:1.75}
+nav button svg{width:21px;height:21px}
+.social button svg{width:23px;height:23px}
+nav button svg,.social button svg{display:block;flex:none}
+section p{border:0;padding:0;line-height:1.45;font-size:clamp(14px,4.52cqw,18px);color:var(--fg)}
+section h2{font-size:7.45cqw;line-height:1.11;letter-spacing:-.02em}
+section small{font-size:clamp(10px,3.2cqw,13px);letter-spacing:.2em;margin-top:2.55cqw}
+section h3{margin:0 0 12px;font-size:clamp(15px,4.65cqw,19px);font-weight:500}
+nav button{min-height:44px;height:clamp(46px,13.7cqw,54px);font-size:clamp(15px,4.55cqw,18px);font-weight:500}
+.social{gap:7cqw}.social button{width:46px;height:44px}
+@media(orientation:portrait){
+main{width:min(100%,480px);min-height:100dvh}
+figure{aspect-ratio:auto;height:min(100vw,480px,48dvh)}
+video{object-position:50% 34%}
+section{padding:0 7% env(safe-area-inset-bottom);justify-content:space-evenly;gap:0}
+h1{font-size:15.7cqw;left:7%;bottom:6%}
+}
+@media(orientation:portrait) and (max-height:720px){
+figure{height:min(100vw,45dvh)}
+section p{line-height:1.34;font-size:clamp(14px,4.36cqw,16px)}
+section h2{font-size:min(7.25cqw,26px)}
+section h3{margin-bottom:9px}
+}
+@media(orientation:landscape) and (max-height:500px){
+section{gap:6px}section h3{margin-bottom:6px}section p{line-height:1.27;font-size:4.4cqw}
+}
+figure h1{font-size:min(13cqw,6.6dvh);letter-spacing:-.025em}@media(orientation:landscape){figure h1{font-size:12.5cqw}}#contact svg{transform:translateX(.5mm)}@media(orientation:portrait){main{--lift:clamp(0px,calc(4dvh - 16px - env(safe-area-inset-bottom)),16px);overflow:clip}figure{height:calc(min(100vw,480px,48dvh) + var(--lift) + .5mm + 10px)}section{margin-bottom:calc(-1 * var(--lift))}}@media(orientation:portrait) and (max-height:720px){figure{height:calc(min(100vw,45dvh + var(--lift)) + .5mm + 10px)}section{margin-bottom:calc(min(100vw,45dvh) - min(100vw,45dvh + var(--lift)))}}@media(orientation:portrait){.social{margin-top:calc(-.5mm - 10px)}}
+@media(min-width:600px) and (max-width:1024px) and (min-height:580px){
+body.Beige{background:#e8dfd3}body main{width:min(94vw,86dvh);height:96dvh;min-height:0;flex-direction:column;align-items:stretch;overflow:hidden;border-radius:20px;box-shadow:0 12px 48px #34261422}
+main figure{width:100%;height:49dvh;aspect-ratio:auto}
+main section{width:100%;margin:0;padding:0 6%;gap:0;justify-content:space-evenly}
+figure h1{font-size:6.4dvh}section h2{font-size:3.4dvh}section small{font-size:1.4dvh;margin-top:1dvh}
+section p{font-size:2dvh;line-height:1.35}section h3{font-size:2dvh;margin-bottom:1.3dvh}
+section nav{width:min(100%,52dvh);margin:auto}section nav button{height:5.8dvh;font-size:2dvh}section .social{margin:0;gap:4dvh}
+}
+@media(min-width:1025px){
+body.Beige{background:#ede2d3}
+body.Beige:before{content:'';position:fixed;inset:0;background:center/cover url(background.webp);filter:saturate(.48) contrast(.9);opacity:.61;z-index:-1}
+body main{width:min(460px,50dvh);min-height:0;height:min(94dvh,960px);flex-direction:column;align-items:stretch;overflow:hidden;border-radius:min(24px,2.4dvh);box-shadow:0 18px 70px #39220f38,0 1px 5px #40240e14}
+main figure{width:100%;height:min(460px,46dvh);aspect-ratio:auto}
+figure h1{font-size:min(6dvh,58px)}
+main section{padding:0 6.5%;width:100%;gap:0;justify-content:space-evenly;margin:0}
+section h2{font-size:min(3.14dvh,29px);line-height:1.12}
+section small{font-size:min(1.34dvh,12px);margin-top:1.1dvh}
+section p{font-size:min(1.92dvh,17px);line-height:1.38}
+section h3{font-size:min(2dvh,18px);margin-bottom:1.3dvh}
+nav button{height:min(6dvh,54px);min-height:0;font-size:min(2dvh,17px)}
+section .social{margin:0}section .social button{min-height:0;height:min(5dvh,44px)}
+}</style><link rel="icon" href="favicon-light.svg" type="image/svg+xml"><link rel="icon" media="(prefers-color-scheme:dark)" href="favicon-dark.svg" type="image/svg+xml"><meta property="og:title" content="Софи · Эксперт по парфюмерии и косметике"><meta property="og:description" content="Создаю персональные парфюмерные гардеробы и индивидуальные палитры макияжа."><meta property="og:image" content="share.jpg"><meta name="twitter:card" content="summary_large_image"></head>
+<body class="Beige"><main><figure><video muted playsinline loop autoplay preload="auto" poster="poster.jpg" src="portrait.mp4" aria-label="Софи"></video>
+<div class="tools"><button aria-label="Поблагодарить" title="Поблагодарить" data-key="card"><svg style="height:18px;width:19.959px;overflow:visible" viewBox="1.125 2.26 21.75 19.615"><path d="M12 21C9 18.5 2 14 2 8.6C2 3.1 8 1 12 6C16 1 22 3.1 22 8.6C22 14 15 18.5 12 21Z"/></svg></button><button id="contact" aria-label="Сохранить контакт или поделиться" title="Сохранить контакт или поделиться"><svg style="height:18px;width:19.924px;overflow:visible" viewBox="1.125 2.225 21.75 19.65"><circle cx="9.3" cy="7" r="3.9"/><path d="M2 19.2C2 15.9 5.2 14 9.3 14S16.6 15.9 16.6 19.2Q16.6 21 14.8 21H3.8Q2 21 2 19.2ZM19 7.5V13.5M16 10.5H22"/></svg></button></div><h1>Софи</h1><div id="kitty" hidden aria-hidden="true"><svg viewBox="0 0 240 200">
+<g stroke="#674749" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#fffaf0" d="M37 89Q29 23 43 20Q55 15 90 49Q119 42 150 49Q186 15 198 21Q210 28 202 89C242 159 181 184 120 184S-2 159 37 89Z"/>
+<path fill="#f3b3ac" stroke="none" d="M49 73L48 35L77 55ZM191 73L192 35L163 55Z"/>
+<g fill="#fac5bd" stroke="none"><ellipse cx="67" cy="132" rx="16" ry="8"/><ellipse cx="173" cy="132" rx="16" ry="8"/></g>
+<path fill="none" d="M65 111Q78 126 92 111M148 111Q162 126 175 111M120 133Q111 147 102 136M120 133Q129 147 138 136M41 122L8 116M42 135L9 141M199 122L232 116M198 135L231 141"/>
+<path fill="#bf7679" stroke="none" d="M110 125Q120 121 130 125Q125 136 120 136T110 125"/>
+<path fill="#fdd699" stroke-width="2" d="M168 43Q170 61 187 63Q170 65 168 83Q166 65 149 63Q166 61 168 43Z"/>
+</g></svg></div></figure>
+<section><div><h2>Эксперт по&nbsp;парфюмерии<br>и&nbsp;косметике</h2><small>ЗОЛОТОЕ ЯБЛОКО</small></div>
+<p>Создаю персональные<br>парфюмерные гардеробы<br>и&nbsp;индивидуальные палитры макияжа.</p>
+<div><h3>Получить консультацию</h3><nav class="pair" aria-label="Получить консультацию"><button data-key="telegram"><svg style="height:18px;width:21.376px;overflow:visible" viewBox=".45 2.8 21.97 18.5"><path transform="translate(-.35 0)" d="M2 10.6 20.7 3q2.5-.9 2 2L19.6 20q-.4 2.2-2.6.7L10.5 16q-1-.8 0-1.7L18 7.6q.4-.7-.6-.2L7.8 13.6q-1 .6-2.6 0L2 12.5q-2.6-.9 0-1.9"/></svg> Telegram</button><button data-key="max"><svg style="height:18px;width:18.000px;overflow:visible" viewBox="1 1 22 22"><path fill-rule="evenodd" d="M12 1C18.4 1 23 5.9 23 12c0 6.3-4.9 11-11 11-2.2 0-3.8-.5-5.2-1.6-1.4 1.1-3.7 1.8-4.3 1.1-.6-.7.1-2.7-.5-5C1.5 15.4 1 14 1 11.6 1 5.6 5.9 1 12 1Zm.2 5.5c-3.2-.1-5.6 2.4-5.6 5.5 0 2.5.8 4.1.7 5.3.8 0 1.6-.6 2.1-1 1 .8 1.9 1.2 3.3 1.2 3 0 5.1-2.7 5.1-5.6 0-2.8-2.4-5.4-5.6-5.4Z"/></svg>MAX</button></nav></div>
+<div class="social"><button data-key="insta" aria-label="Instagram"><svg style="height:20px;width:20.000px;overflow:visible" viewBox="1.5 1.5 21 21"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.6"/><circle cx="12" cy="12" r="4.65"/></g><circle cx="18" cy="6.3" r="1.25"/></svg></button><button data-key="channel" aria-label="Telegram-канал"><svg style="height:20px;width:23.751px;overflow:visible" viewBox=".45 2.8 21.97 18.5"><path transform="translate(-.35 0)" d="M2 10.6 20.7 3q2.5-.9 2 2L19.6 20q-.4 2.2-2.6.7L10.5 16q-1-.8 0-1.7L18 7.6q.4-.7-.6-.2L7.8 13.6q-1 .6-2.6 0L2 12.5q-2.6-.9 0-1.9"/></svg></button><button data-key="youtube" aria-label="YouTube"><svg style="height:20px;width:28.395px;overflow:visible" viewBox=".5 3.9 23 16.2"><path fill-rule="evenodd" d="M1 7Q1.5 4.5 4 4.3Q12 3.5 20 4.3Q22.5 4.5 23 7Q24 12 23 17Q22.5 19.5 20 19.7Q12 20.5 4 19.7Q1.5 19.5 1 17Q0 12 1 7M10 8.5V15.5L16 12Z"/></svg></button></div>
+</section></main>
+<dialog id="box"><h2></h2><p></p><div id="options" hidden><img alt="QR-код визитки Софи" style="display:block;width:min(198px,36dvh,100%);height:auto;margin:0 auto 6px;border-radius:8px" src="qr.svg"><div style="font-size:14px;letter-spacing:.04em;margin-bottom:16px">www.sofi-gold.ru</div><a id="save" download="Sofi.vcf">Сохранить контакт</a><button id="share">Поделиться контактом</button></div><button id="copy" hidden></button><a id="take" hidden download="Sofi.vcf">Скачать контакт (.vcf)</a><button id="closeBox">Закрыть</button></dialog>
+<script>
+const profile={telegram:"",max:"",insta:"",channel:"",youtube:"",card:"",phone:"",website:""};
+const Q=s=>document.querySelector(s),box=Q('#box'),save=Q('#save'),take=Q('#take'),copy=Q('#copy');
+const title='Софи · Золотое Яблоко';
+const info='Софи\nЭксперт по парфюмерии и косметике\nЗолотое Яблоко';
+const links=['telegram','max','insta','channel','youtube','website'].map(k=>profile[k]).filter(Boolean);
+const text=[info,profile.phone,...links].filter(Boolean).join('\n');
+const esc=s=>s.replace(/([,;\\])/g,'\\$1').replace(/\r?\n/g,'\\n');
+const lines=['BEGIN:VCARD','VERSION:3.0','N:;Софи;;;','FN:Софи','ORG:Золотое Яблоко','TITLE:Эксперт по парфюмерии и косметике','NOTE:Парфюмерия и косметика'];
+if(profile.phone)lines.push('TEL;TYPE=CELL:'+profile.phone);
+for(const url of links)lines.push('URL:'+esc(url));
+lines.push('PHOTO;ENCODING=b;TYPE=JPEG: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','END:VCARD','');
+const fold=s=>{let len=0,out='';for(const ch of s){const bytes=new TextEncoder().encode(ch).length;if(len+bytes>74){out+='\r\n ';len=1}out+=ch;len+=bytes}return out};
+const content=lines.map(fold).join('\r\n');
+const file=new File([content],'Sofi.vcf',{type:'text/vcard'});
+save.href=take.href=URL.createObjectURL(file);
+function show(label,body,clip='',vcf=false){
+ box.querySelector('h2').textContent=label;box.querySelector('p').textContent=body;
+ take.hidden=!vcf;copy.hidden=!clip;copy.textContent=vcf?'Скопировать данные':'Скопировать номер';
+ copy.onclick=async()=>{try{await navigator.clipboard.writeText(clip);copy.textContent='Скопировано'}catch{const sel=getSelection(),range=document.createRange();range.selectNodeContents(box.querySelector('p'));sel.removeAllRanges();sel.addRange(range);copy.textContent='Скопируйте выделенный текст'}};
+ Q('#options').hidden=true;if(!box.open)box.showModal();
+}
+Q('#contact').onclick=()=>{show('Контакт Софи','Эксперт по парфюмерии и косметике');Q('#options').hidden=false};
+Q('#closeBox').onclick=()=>box.close();
+Q('#share').onclick=async()=>{
+ if(navigator.share){
+  try{const files=[file];if(navigator.canShare?.({files})){await navigator.share({title,files});return}
+  await navigator.share({title,text});return}catch(e){if(e.name==='AbortError')return}
+ }
+ show('Поделиться контактом',text,text,true);
+};
+document.querySelectorAll('[data-key]').forEach(btn=>btn.onclick=()=>{
+ const k=btn.dataset.key,v=profile[k];
+ if(k==='card')return show('Поблагодарить Софи',v||'Номер карты пока не указан.',v);
+ if(v)location.href=v;else show(btn.getAttribute('aria-label')||btn.textContent.trim(),'Ссылка пока не добавлена.');
+});
+let start;
+addEventListener('touchstart',e=>{start=!box.open&&scrollY<=0&&e.touches.length===1?e.touches[0]:null},{passive:true});
+addEventListener('touchcancel',()=>start=null);
+addEventListener('touchend',e=>{let t=e.changedTouches[0];if(start&&!box.open&&t.clientY-start.clientY>100&&Math.abs(t.clientX-start.clientX)<60)location.reload();start=null},{passive:true});
+
+let audio,purring=false,press,taps=[];
+const portrait=Q('figure');
+/* Audio: Tobias Puderer, Felis silvestris catus purrs.ogg, https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus_purrs.ogg . Excerpt 8–13s, mono, EQ, level and fades. Adapted sound CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ */
+function purr(){audio??=new Audio('purr.wav');audio.currentTime=0;audio.play().catch(()=>{})}
+portrait.addEventListener('pointerdown',e=>{
+ press=null;if(purring||e.target.closest('button')||!e.isPrimary||e.button!==0){taps=[];return}
+ press=[e.clientX,e.clientY,performance.now()];
+});
+portrait.addEventListener('pointercancel',()=>{press=null;taps=[]});
+portrait.addEventListener('pointerup',e=>{
+ if(!press||purring)return;
+ const [x,y,t]=press,now=performance.now();press=null;
+ if(now-t>350||Math.hypot(e.clientX-x,e.clientY-y)>18){taps=[];return}
+ taps=taps.filter(a=>now-a[2]<1000&&Math.hypot(a[0]-x,a[1]-y)<60);
+ taps.push([x,y,now]);if(taps.length<3)return;
+ taps=[];purring=true;Q('#kitty').hidden=false;
+ setTimeout(()=>{Q('#kitty').hidden=true;purring=false},5000);
+ purr()
+});
+</script></body></html>
